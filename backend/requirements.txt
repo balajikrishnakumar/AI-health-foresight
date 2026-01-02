@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pymongo
+motor
+scikit-learn
+numpy
+pandas
+pytesseract
+opencv-python
+python-multipart
